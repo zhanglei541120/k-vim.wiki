@@ -1,2 +1,1 @@
-ls
-echo bbbbbbbbbbbbb
+echo CCCCCCCCCCCCCCC
